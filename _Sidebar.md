@@ -1,5 +1,4 @@
 # [Wiki](https://github.com/Execute5468/Orchid-Wiki/wiki)
-## Management
 ## Building
 - Bell Stands
 - Dyed Terracotta Pots
