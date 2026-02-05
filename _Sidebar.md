@@ -17,12 +17,10 @@
 - Saturation Bar
 - Spyglass Zoom
 - Model Changes
-## Combat
-- Combat Tweaks
 ## Crafting
 - Crafting Tweaks
 ## Tools
-- Tool Tweaks
+- [Tool & Combat Tweaks](https://github.com/Execute5468/Orchid-Wiki/wiki/Tool-Tweaks)
 - Padded Elytra
 - Trowel
 ## Miscellaneous
