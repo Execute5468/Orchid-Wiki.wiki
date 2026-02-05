@@ -1,7 +1,4 @@
 # [Wiki](https://github.com/Execute5468/Orchid-Wiki/wiki)
-## Automation
-- Copper Hopper
-- Copper Rail
 ## Building
 - Bell Stands
 - Dyed Terracotta Pots
@@ -13,12 +10,16 @@
 - Vertical Slabs
 - Wrought Iron
 ## Client
-- Better Powered Rail
 - Saturation Bar
 - Spyglass Zoom
 - Model Changes
 ## Crafting
 - Crafting Tweaks
+## Redstone
+- Better Powered Rail
+- Copper Hopper
+- Copper Rail
+- Wrought Iron Bulb
 ## Tools
 - [Tool & Combat Tweaks](https://github.com/Execute5468/Orchid-Wiki/wiki/Tool-Tweaks)
 - Padded Elytra
