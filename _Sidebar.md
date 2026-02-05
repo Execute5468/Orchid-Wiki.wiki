@@ -13,7 +13,6 @@
 - Trowel
 - Padded Elytra
 ## Automation
-- Better Powered Rail
 - Copper Hopper
 - Copper Rail
 ## Client
@@ -22,6 +21,7 @@
 - Model Changes
 ## Tweaks
 - Altcursor
+- Better Powered Rail
 - Bundle Tweaks
 - Crafting Tweaks
 - Tool & Combat Tweaks
