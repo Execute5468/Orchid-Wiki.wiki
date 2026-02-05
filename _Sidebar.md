@@ -1,4 +1,7 @@
 # [Wiki](https://github.com/Execute5468/Orchid-Wiki/wiki)
+## Automation
+- Copper Hopper
+- Copper Rail
 ## Building
 - Bell Stands
 - Dyed Terracotta Pots
@@ -9,23 +12,22 @@
 - Variant Chests
 - Vertical Slabs
 - Wrought Iron
-## Tools
-- Trowel
-- Padded Elytra
-## Automation
-- Copper Hopper
-- Copper Rail
 ## Client
+- Better Powered Rail
 - Saturation Bar
 - Spyglass Zoom
 - Model Changes
-## Tweaks
-- Altcursor
-- Better Powered Rail
-- Bundle Tweaks
+## Combat
+- Combat Tweaks
+## Crafting
 - Crafting Tweaks
-- Tool & Combat Tweaks
+## Tools
+- Tool Tweaks
+- Padded Elytra
+- Trowel
 ## Miscellaneous
+- Altcursor
+- Bundle Tweaks
 - GameRules
 - Preservation
 - Totem of Holding
