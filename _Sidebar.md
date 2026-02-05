@@ -24,7 +24,7 @@
 - Padded Elytra
 - Trowel
 ## Miscellaneous
-- Altcursor
+- [Altcursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor)
 - Bundle Tweaks
 - GameRules
 - Preservation
