@@ -256,7 +256,7 @@ Used in the `#orchid:bundles_hex_stackable` tag.
 - `orchid:white_padded_elytra`
 
 ### steps
-****#orchid:steps**** *(60 values)*:
+****#orchid:steps**** *(61 values)*:
 - `orchid:smooth_stone_step`
 - `orchid:smooth_end_stone_step`
 - `orchid:cobblestone_tile_step`
@@ -317,6 +317,7 @@ Used in the `#orchid:bundles_hex_stackable` tag.
 - `orchid:waxed_exposed_cut_copper_step`
 - `orchid:waxed_weathered_cut_copper_step`
 - `orchid:waxed_oxidized_cut_copper_step`
+- `#orchid:wooden_steps`
 
 ### wooden_chests
 ****#orchid:wooden_chests**** *(14 values)*:
@@ -352,3 +353,7 @@ Used in the `#orchid:steps` tag.
 - `orchid:bamboo_step`
 - `orchid:crimson_step`
 - `orchid:warped_step`
+
+### wooden_vertical_slabs
+Used in the `#orchid:vertical_slabs` tag.  
+  
