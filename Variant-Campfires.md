@@ -1,3 +1,7 @@
+&nbsp;&nbsp;&nbsp;&nbsp;<sup> *Main article: [Campfire](https://minecraft.wiki/w/Campfire)* </sup><br>
+Orchid introduces a new type of campfire that comes in all burnable wood types. They function nearly identically to their vanilla campfire counterparts, save for a few key mechanical differences.
+
+&nbsp;&nbsp;&nbsp;&nbsp;<sub>*If the gif are not in-sync, please try reloading the page.*</sub>
 <table>
     <th colspan="2">Campfires</th>
     <tbody>
@@ -43,7 +47,7 @@
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/Invicon_Wooden_Pickaxe.png?86864" /> </td>
+            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>
@@ -55,7 +59,10 @@
         </tr>
         <tr>
             <td> Luminous </td>
-            <td> Yes (15) when lit </td>
+            <td width="180"> 
+                <b> Coal/Charcoal Ash: </b> Yes (15) when lit<br>
+                <b> Soul Soil Ash: </b> <br> Yes (10) when lit
+            </td>
         </tr>
         <tr>
             <td> Transparent </td>
