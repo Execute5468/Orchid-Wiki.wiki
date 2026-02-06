@@ -15,5 +15,5 @@ Orchid modifies the vanilla [bundle](https://minecraft.wiki/w/Bundle), allowing 
 |<ul><li>Beds</li><li>Boats</li><li>Boat with Chests</li><li>Minecart</li><li>Minecart with Hopper</li><li>Minecart with Chest</li><li>Minecart with Furnace</li><li>Minecart with TNT</li><li>Minecart with Command Block</li><li>Minecart with Copper Hopper</li><li>Water Bucket</li></ul>|<ul><li>Lava Bucket</li><li>Powder Snow Bucket</li><li>Milk Bucket</li><li>Bucket of Cod</li><li>Bucket of Salmon</li><li>Bucket of Tropical Fish</li><li>Bucket of Pufferfish</li><li>Bucket of Axolotl</li><li>Bucket of Tadpole</li><li>Music Discs</li><li>Mushroom Stew</li></ul>|<ul><li>Rabbit Stew</li><li>Suspicious Stew</li><li>Beetroot Soup</li><li>Saddle</li><li>Cake</li><li>Goat Horn</li><li>Knowledge Book</li><li>Potions</li><li>Book and Quill</li></ul>|
 
 ## Data values
-&nbsp;&nbsp;&nbsp;&nbsp;<sup> Main article: [Item tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags) </sup> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;<sup> Main article: [Item tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags#bundle_hex_stack) </sup> <br>
 The stack behavior of the bundles are data-driven, via the use of item tags.
