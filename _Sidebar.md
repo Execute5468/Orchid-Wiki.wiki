@@ -25,13 +25,13 @@
 - Padded Elytra
 - [Trowel](https://github.com/Execute5468/Orchid-Wiki/wiki/Trowel)
 ## Data values
-- Item Tags
+- [Item Tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags)
 - Block Tags
 ## Miscellaneous
 - [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor)
-- Bundle Tweaks
 - GameRules
 - Preservation
+- [Stackabundles](https://github.com/Execute5468/Orchid-Wiki/wiki/Stackabundles)
 - Totem of Holding
 - Vine snipping
 - [Waystone](https://github.com/Execute5468/Orchid-Wiki/wiki/Waystone)
