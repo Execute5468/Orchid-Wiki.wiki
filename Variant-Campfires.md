@@ -1,4 +1,3 @@
-&nbsp;&nbsp;&nbsp;&nbsp;<sup> *Main article: [Campfire](https://minecraft.wiki/w/Campfire)* </sup><br>
 Orchid introduces a new type of campfire that comes in all burnable wood types. They function nearly identically to their vanilla campfire counterparts, save for a few key mechanical differences.
 
 &nbsp;&nbsp;&nbsp;&nbsp;<sub>*If the gif are not in-sync, please try reloading the page.*</sub>
@@ -82,3 +81,19 @@ Orchid introduces a new type of campfire that comes in all burnable wood types. 
         </tr>
     </tbody>
 </table>
+
+## Obtaining
+### Crafting
+Campfires can be crafted using 2 logs of one particular wood type and 2 sticks.
+
+## Usage
+&nbsp;&nbsp;&nbsp;&nbsp;<sup> *Main article: [Campfire](https://minecraft.wiki/w/Campfire)* </sup><br>
+Like their vanilla counterparts, these campfires emit light, can cook food, can be turned into a signal fire using hay bales, can damage mobs, and can be used to pacify bees.
+
+### Placement
+In contrast to their vanilla counterparts, these campfires are ashless when placed. When in this state they, do not emit any light, cannot cook food (though items may still be placed on them), and do not damage mobs.
+
+### Ashes
+If a fuel item, namely `Coal`, `Charcoal`, or `Soul Soil` is `used` on an ashless campfire, the campfire will gain an ash respective to the type of fuel used, consuming one of that item. In this state, it can be lit. Charcoal and Coal campfires produce normal flames that deal 1 Hit Point of damage to mobs standing on top of them. In contrast, Soul Soil campfires produce soul flames that deal 2 Hit Points of damage. <br><br>
+`Using` a shovel on a lit campfire will put out the fire. `Using` a shovel on an unlit campfire will remove the ash, dropping the fuel item. The fuel item is also dropped upon breaking a campfire containing ash. <br><br>
+In spite of being different states, Coal and Charcoal ashes are visually identical and function identically, aside from dropping different fuel items when recovered.
