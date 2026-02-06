@@ -5,6 +5,7 @@
 - More Bells
 - Step Blocks
 - Variant Bookshelves
+- Variant Chiseled Bookshelves
 - Variant Campfires
 - Variant Chests
 - Vertical Slabs
