@@ -18,7 +18,9 @@ The trowel will iterate over every slot in the hotbar for blocks elligible to be
 A trowel can be combined with another trowel in an anvil, preserving the enchantments of both.
 
 ### Enchantments
-Trowel can receive the following enchantments:
-- Unbreaking
-- Mending
-- Curse of Vanishing
+Trowels cannot be enchanted on the enchanting table, but on an anvil it can receive the following enchantments:
+|Name|Description|Max level|Method|Weight|
+| :------ | :------ | :------ | :------ | :------ |
+|Unbreaking|Grants a chance to negate durability consumption.|III|Anvil|5|
+|Mending|Repairs the trowel when obtaining experience|I|Anvil|2|
+|Curse of Vanishing|The trowel vanishes on death and does not drop as an item|I|Anvil|1|
