@@ -62,7 +62,8 @@ A waystone can be crafted using 6 polished deepslate, 2 eyes of ender, and one n
 
 ## Usage
 ### Charging
-When placed, a waystone has no (zero) charge. `Using` an eye of ender on it increases the charge by 1 up to 4 charges. At 1 charge, the waystone emits a light level of 3. Each charge increases the light level by 4 for a maximum of 15.
+When placed, a waystone has no (zero) charge. `Using` an eye of ender on it increases the charge by 1 up to 4 charges. At 1 charge, the waystone emits a light level of 3. Each charge increases the light level by 4 for a maximum of 15.<br><br>
+A dispenser filled with eyes of ender can also be used to charge a waystone if it is below maximum charge.
 
 ### Compass binding
 `Using` a compass on a waystone will bind the compass to that waystone, and will turn the compass into a waystone compass.
