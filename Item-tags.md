@@ -353,7 +353,4 @@ Used in the `#orchid:steps` tag.
 - `orchid:bamboo_step`
 - `orchid:crimson_step`
 - `orchid:warped_step`
-
-### wooden_vertical_slabs
-Used in the `#orchid:vertical_slabs` tag.  
   
