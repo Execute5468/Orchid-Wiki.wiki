@@ -7,7 +7,7 @@
             <td colspan="2"> <div align="center"> trowel.png </div> </td>
         </tr>
         <tr>
-            <td width="70%">Rarity tier</td>
+            <td width="100%">Rarity tier</td>
             <td>Common</td>
         </tr>
         <tr>
