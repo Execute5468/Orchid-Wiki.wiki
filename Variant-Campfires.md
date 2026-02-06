@@ -28,7 +28,7 @@
                 <sup> Soul Soil Ash </sup> <br>
                 <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
                 <sup> Lit Coal/Charcoal Ash</sup> <br>
-                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
+                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/80b86a39-b8c6-400d-9cfd-4d84cc8a5ffc" /> <br>
                 <sup> Lit Soul Soil Ash </sup> <br>
                     <img width="36" height="36" alt="copper-hopper-item" src="https://github.com/user-attachments/assets/6dde3819-98d2-4985-b5e0-643423cb2c53" />
             </td>
