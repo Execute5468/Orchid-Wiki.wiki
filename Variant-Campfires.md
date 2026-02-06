@@ -2,8 +2,8 @@
     <th colspan="2">Campfires</th>
     <tbody>
         <tr>
-            <td align="center"> Campfires </td>
-            <td align="center"> Stripped Campfires</td>
+            <td align="center"> Regular </td>
+            <td align="center"> Stripped </td>
         </tr>
         <tr>
             <td align="center"> 
@@ -15,7 +15,7 @@
                 <sup> Soul Soil Ash </sup> <br>
                 <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
                 <sup> Lit Coal/Charcoal Ash</sup> <br>
-                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
+                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/24647ecb-2ce9-4f2a-95d1-cc84022bbe66" /> <br>
                 <sup> Lit Soul Soil Ash </sup> <br>
                     <img width="36" height="36" alt="copper-hopper-item" src="https://github.com/user-attachments/assets/6dde3819-98d2-4985-b5e0-643423cb2c53" />
             </td>
