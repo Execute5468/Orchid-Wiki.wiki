@@ -17,7 +17,7 @@
                 <sup> Lit Coal/Charcoal Ash</sup> <br>
                 <img width="150" height="150" alt="lit-regular-soul-ash" src="https://github.com/user-attachments/assets/24647ecb-2ce9-4f2a-95d1-cc84022bbe66" /> <br>
                 <sup> Lit Soul Soil Ash </sup> <br>
-                    <img width="36" height="36" alt="regular-item" src="https://github.com/user-attachments/assets/6dde3819-98d2-4985-b5e0-643423cb2c53" />
+                    <img width="36" height="36" alt="regular-item" src="https://github.com/user-attachments/assets/a52792ac-b289-4e49-a364-cfeae96a4bdd" />
             </td>
             <td align="center"> 
                 <img width="150" height="150" alt="stripped-ashless" src="https://github.com/user-attachments/assets/ad1cf010-373f-49a6-bd54-0bedabc68479" /> <br>
@@ -30,7 +30,7 @@
                 <sup> Lit Coal/Charcoal Ash</sup> <br>
                 <img width="150" height="150" alt="lit-stripped-soul-ash" src="https://github.com/user-attachments/assets/80b86a39-b8c6-400d-9cfd-4d84cc8a5ffc" /> <br>
                 <sup> Lit Soul Soil Ash </sup> <br>
-                    <img width="36" height="36" alt="stripped-item" src="https://github.com/user-attachments/assets/6dde3819-98d2-4985-b5e0-643423cb2c53" />
+                    <img width="36" height="36" alt="stripped-item" src="https://github.com/user-attachments/assets/41868a6c-edcb-442e-bb9b-73d83edf1a52" />
             </td>
         </tr>
         <tr>
