@@ -1,43 +1,43 @@
 The ****waystone**** is a block that allows for the player to instantly teleport. It will only work if fueled by eyes of ender.
 
 <table>
-    <th width="308px" colspan="2">Trowel</th>
+    <th width="308px" colspan="2">Waystone</th>
     <tbody>
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/08478ec7-673e-45f2-83ab-ae96359b116a" /> <br>
-                    0 charges <br>
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/acc4f7ea-b66f-4081-8e2e-c0c548aab62f" /> <br>
-                    1 charge <br>
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/0d77c790-17ed-4d8d-9fb8-033deb0147c9"/> <br>
-                    2 charges <br>
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/9862d34c-7b1c-4c2a-9667-cfdd57058b23" /> <br>
-                    3 charges <br>
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/88a5f6d9-282b-4aab-993f-2f642cde5ade" /> <br>
-                    4 charges <br>
+                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/6b670daf-1f0d-4fcf-bbed-cdc26f921fd9" /> <br>
                 </div> 
             </td>
         </tr>
         <tr>
-            <td>Rarity tier</td>
-            <td>Common</td>
+            <td> Renewable </td>
+            <td> No </td>
         </tr>
         <tr>
-            <td>Durability</td>
-            <td>741</td>
+            <td> Stackable </td>
+            <td> Yes (64) </td>
         </tr>
         <tr>
-            <td>Renewable</td>
-            <td>Yes</td>
+            <td> Tool </td>
+            <td> <img width="16" height = "16" alt="pickaxe" src="https://minecraft.wiki/images/Diamond_Pickaxe_JE3_BE3.png?7409d" /> </td>
         </tr>
         <tr>
-            <td>Stackable</td>
-            <td>No</td>
+            <td> Blast resistance </td>
+            <td> 1,200 </td>
+        </tr>
+        <tr>
+            <td> Hardness </td>
+            <td> 50 </td>
+        </tr>
+        <tr>
+            <td> Liminous </td>
+            <td> 
+                <b> Charge 1, 2, 3, 4:</b> Yes (3, 7, 11, 15) <br> 
+                <b> Not Charged:</b> No</td>
         </tr>
     </tbody>
 </table>
-
 
 ## Obtaining
 ### Breaking
