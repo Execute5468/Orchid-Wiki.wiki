@@ -9,7 +9,7 @@
             <td align="center"> 
                 <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
                 <sup> Ashless </sup> <br>
-                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
+                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/ff76a42c-8f69-419c-a9b8-41f4888a158b" /> <br>
                 <sup> Coal/Charcoal Ash </sup> <br>
                 <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
                 <sup> Soul Soil Ash </sup> <br>
@@ -22,7 +22,7 @@
             <td align="center"> 
                 <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
                 <sup> Ashless </sup> <br>
-                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
+                <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/a68d2389-4ea0-4964-9739-66bb27a4afc1" /> <br>
                 <sup> Coal/Charcoal Ash </sup> <br>
                 <img width="150" height="150" alt="copper-hopper-block" src="https://github.com/user-attachments/assets/7bda2695-83c2-4935-ac8f-a80dc9d30433" /> <br>
                 <sup> Soul Soil Ash </sup> <br>
