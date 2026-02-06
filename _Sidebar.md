@@ -24,6 +24,9 @@
 - [Tool & Combat Tweaks](https://github.com/Execute5468/Orchid-Wiki/wiki/Tool-Tweaks)
 - Padded Elytra
 - [Trowel](https://github.com/Execute5468/Orchid-Wiki/wiki/Trowel)
+## Data values
+- Item Tags
+- Block Tags
 ## Miscellaneous
 - [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor)
 - Bundle Tweaks
