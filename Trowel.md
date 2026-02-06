@@ -1,13 +1,13 @@
 **Trowel** is a tool used to randomly place blocks from the hotbar.
 
-<table>
+<table width="100%">
     <th colspan="2">Trowel</th>
     <tbody>
         <tr>
             <td colspan="2"> <div align="center"> trowel.png </div> </td>
         </tr>
         <tr>
-            <td width="100%">Rarity tier</td>
+            <td>Rarity tier</td>
             <td>Common</td>
         </tr>
         <tr>
