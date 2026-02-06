@@ -4,7 +4,7 @@
 - Dyed Terracotta Pots
 - More Bells
 - Step Blocks
-- Variant Bookshelves
+- [Variant Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Bookshelves)
 - [Variant Chiseled Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chiseled-Bookshelves)
 - Variant Campfires
 - Variant Chests
