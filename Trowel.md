@@ -1,6 +1,6 @@
 **Trowel** is a tool used to randomly place blocks from the hotbar.
 
-<table width="100%">
+<table width="400px">
     <th colspan="2">Trowel</th>
     <tbody>
         <tr>
