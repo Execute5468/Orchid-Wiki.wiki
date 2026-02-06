@@ -18,3 +18,7 @@ Orchid modifies the vanilla [bundle](https://minecraft.wiki/w/Bundle), allowing 
   <li>Elytra</li>
   <li>Padded elytra</li>
 </ul>
+
+| Column 1 | Column 2 |
+| :--------- | :--------- |
+| List items: | <ul><li>item 1</li><li>item 2</li></ul> |
