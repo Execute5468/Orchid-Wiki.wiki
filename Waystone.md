@@ -1,0 +1,30 @@
+The ****waystone**** is a block that allows for the player to instantly teleport. It will only work if fueled by eyes of ender.
+
+## Obtaining
+### Breaking
+A pickaxe is required to break the waystone or else its breaking time will increase and it will drop nothing.
+
+### Crafting
+A waystone can be crafted using 6 polished deepslate, 2 eyes of ender, and one netherite ingot.
+
+## Usage
+### Charging
+When placed, a waystone has no (zero) charge. `Using` an eye of ender on it increases the charge by 1 up to 4 charges. At 1 charge, the waystone emits a light level of 3. Each charge increases the light level by 4 for a maximum of 15.
+
+### Compass binding
+`Using` a compass on a waystone will bind the compass to that waystone, and will turn the compass into a waystone compass.
+
+### Compass unbinding
+`Using` a waystone compass with [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor) enabled on the waystone that it is bound to will unbind the compass. Alternatively, breaking the waystone will automatically unbind all waystone compasses stored within a player's inventory.
+
+### Teleporting
+`Using` a waystone compass on any charged waystone that it is not bound to will consume one charge from the waystone and teleport the player to the waystone that the compass is bound to. The position that the player is teleported to is determined with the same algorithm as the [respawn anchor](https://minecraft.wiki/w/Respawn_Anchor). If no valid position exists, the teleportation will fail and will play an audible fail sound, consuming no charge. Upon a successful `use` of the waystone, a 10 second cooldown will be applied to all compasses held by the player, temporaily disabling its use for teleportation.
+
+### Totem recovery
+`Using` a [recovery compass](https://minecraft.wiki/w/Recovery_Compass) on a fully charged waystone will teleport the player's totem of holding to the waystone, consuming all 4 charges. If the player does not have an active totem, the waystone is not fully charged, or the 2 blocks directly above the waystone are obstructed, the recovery will fail, playing an audible fail sound. Upon successful recovery, a 10 second cooldown will be applied to all waystone compasses held by the player, temporarily disabling its use for totem recovery.
+
+### Redstone
+A waystone with 1 charge provides a [comparator](https://minecraft.wiki/w/Comparator) output of 3. Each charge increases the signal strength by 4 for a maximum of 15.
+
+### Piston interactivity
+Waystones cannot be pushed by pistons.
