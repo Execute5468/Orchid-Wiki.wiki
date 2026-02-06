@@ -5,7 +5,7 @@
 - More Bells
 - Step Blocks
 - Variant Bookshelves
-- Variant Chiseled Bookshelves
+- [Variant Chiseled Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chiseled-Bookshelves)
 - Variant Campfires
 - Variant Chests
 - Vertical Slabs
