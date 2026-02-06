@@ -1,5 +1,44 @@
 The ****waystone**** is a block that allows for the player to instantly teleport. It will only work if fueled by eyes of ender.
 
+<table>
+    <th width="308px" colspan="2">Trowel</th>
+    <tbody>
+        <tr>
+            <td colspan="2"> 
+                <div align="center"> 
+                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/08478ec7-673e-45f2-83ab-ae96359b116a" /> <br>
+                    0 charges <br>
+                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/acc4f7ea-b66f-4081-8e2e-c0c548aab62f" /> <br>
+                    1 charge <br>
+                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/0d77c790-17ed-4d8d-9fb8-033deb0147c9"/> <br>
+                    2 charges <br>
+                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/9862d34c-7b1c-4c2a-9667-cfdd57058b23" /> <br>
+                    3 charges <br>
+                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/88a5f6d9-282b-4aab-993f-2f642cde5ade" /> <br>
+                    4 charges <br>
+                </div> 
+            </td>
+        </tr>
+        <tr>
+            <td>Rarity tier</td>
+            <td>Common</td>
+        </tr>
+        <tr>
+            <td>Durability</td>
+            <td>741</td>
+        </tr>
+        <tr>
+            <td>Renewable</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>Stackable</td>
+            <td>No</td>
+        </tr>
+    </tbody>
+</table>
+
+
 ## Obtaining
 ### Breaking
 A pickaxe is required to break the waystone or else its breaking time will increase and it will drop nothing.
