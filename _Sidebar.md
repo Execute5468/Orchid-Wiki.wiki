@@ -10,7 +10,7 @@
 - Vertical Slabs
 - Wrought Iron
 ## Client
-- Saturation Bar
+- [Saturation Bar](https://github.com/Execute5468/Orchid-Wiki/wiki/Saturation-Bar)
 - Spyglass Zoom
 - Model Changes
 ## Crafting
