@@ -1,5 +1,6 @@
 The ****waystone**** is a block that allows for the player to instantly teleport. It will only work if fueled by eyes of ender.
 
+
 <table>
     <th width="308px" colspan="2">Waystone</th>
     <tbody>
@@ -11,7 +12,7 @@ The ****waystone**** is a block that allows for the player to instantly teleport
             </td>
         </tr>
         <tr>
-            <td> Renewable </td>
+            <td width="80px"> Renewable </td>
             <td> No </td>
         </tr>
         <tr>
@@ -20,7 +21,7 @@ The ****waystone**** is a block that allows for the player to instantly teleport
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="16" height = "16" alt="pickaxe" src="https://minecraft.wiki/images/Diamond_Pickaxe_JE3_BE3.png?7409d" /> </td>
+            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/Diamond_Pickaxe_JE3_BE3.png?7409d" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>
@@ -32,9 +33,22 @@ The ****waystone**** is a block that allows for the player to instantly teleport
         </tr>
         <tr>
             <td> Liminous </td>
-            <td> 
-                <b> Charge 1, 2, 3, 4:</b> Yes (3, 7, 11, 15) <br> 
-                <b> Not Charged:</b> No</td>
+            <td width="120px">
+                    <b> Charge 1, 2, 3, 4:</b> Yes (3, 7, 11, 15) <br> 
+                    <b> Not Charged:</b> No
+            </td>
+        </tr>
+        <tr>
+            <td> Transparent </td>
+            <td> No </td>
+        </tr>
+        <tr>
+            <td> Flammable </td>
+            <td> No </td>
+        </tr>
+        <tr>
+            <td> Catches fire from lava </td>
+            <td> No </td>
         </tr>
     </tbody>
 </table>
