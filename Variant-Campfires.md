@@ -87,7 +87,7 @@ Orchid introduces a new type of campfire that comes in all burnable wood types. 
 Campfires can be crafted using 2 logs of one particular wood type and 2 sticks.
 
 ## Usage
-&nbsp;&nbsp;&nbsp;&nbsp;<sup> *Main article: [Campfire](https://minecraft.wiki/w/Campfire)* </sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<sup> *Main article:  [Campfire](https://minecraft.wiki/w/Campfire)* on Minecraft Wiki</sup><br>
 Like their vanilla counterparts, these campfires emit light, can cook food, can be turned into a signal fire using hay bales, can damage mobs, and can be used to pacify bees.
 
 ### Placement
