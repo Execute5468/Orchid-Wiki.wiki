@@ -18,7 +18,7 @@
 - Crafting Tweaks
 ## Redstone
 - Better Powered Rail
-- Copper Hopper
+- [Copper Hopper](https://github.com/Execute5468/Orchid-Wiki/wiki/Copper-Hopper)
 - Copper Rail
 - Wrought Iron Bulb
 ## Tools
