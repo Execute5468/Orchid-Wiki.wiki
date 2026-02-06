@@ -31,4 +31,4 @@
 - Preservation
 - Totem of Holding
 - Vine snipping
-- Waystone
+- [Waystone](https://github.com/Execute5468/Orchid-Wiki/wiki/Waystone)
