@@ -1,5 +1,30 @@
 **Trowel** is a tool used to randomly place blocks from the hotbar.
 
+<table>
+    <th colspan="2">Trowel</th>
+    <tbody>
+        <tr>
+            <td colspan="2"> <div align="center"> trowel.png </div> </td>
+        </tr>
+        <tr>
+            <td width="70%">Rarity tier</td>
+            <td>Common</td>
+        </tr>
+        <tr>
+            <td>Durability</td>
+            <td>741</td>
+        </tr>
+        <tr>
+            <td>Renewable</td>
+            <td>Yes</td>
+        </tr>
+        <tr>
+            <td>Stackable</td>
+            <td>No</td>
+        </tr>
+    </tbody>
+</table>
+
 ## Obtaining
 ### Crafting
 Trowels are crafted using 1 stick and 1 copper ingot.
