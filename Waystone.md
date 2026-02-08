@@ -66,7 +66,8 @@ When placed, a waystone has no (zero) charge. `Using` an eye of ender on it incr
 A dispenser filled with eyes of ender can also be used to charge a waystone if it is below maximum charge.
 
 ### Compass binding
-`Using` a compass on a waystone will bind the compass to that waystone, and will turn the compass into a waystone compass.
+`Using` a compass on a waystone will bind the compass to that waystone, and will turn the compass into a waystone compass. <br><br>
+Waystone compasses point towards their respective waystones, and show the coordinates of the waystone in their tooltip.
 
 ### Compass unbinding
 `Using` a waystone compass with [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor) enabled on the waystone that it is bound to will unbind the compass. Alternatively, breaking the waystone will automatically unbind all waystone compasses stored within a player's inventory.
