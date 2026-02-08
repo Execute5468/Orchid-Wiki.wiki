@@ -6,7 +6,7 @@
 - Step Blocks
 - [Variant Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Bookshelves)
 - [Variant Chiseled Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chiseled-Bookshelves)
-- Variant Campfires
+- [Variant Campfires](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Campfires)
 - Variant Chests
 - Vertical Slabs
 - Wrought Iron
