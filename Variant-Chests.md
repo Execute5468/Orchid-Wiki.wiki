@@ -35,7 +35,7 @@ Orchid adds several a **Chest** variant for every wood type, including oak. Thes
             <td> 2.5 </td>
         </tr>
         <tr>
-            <td> Liminous </td>
+            <td> Luminous </td>
             <td> No </td>
         </tr>
         <tr>
