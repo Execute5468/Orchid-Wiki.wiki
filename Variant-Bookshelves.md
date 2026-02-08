@@ -33,7 +33,7 @@ In addition, the standard "Bookshelf" has been renamed to "Oak Bookshelf"
             <td> 1.5 </td>
         </tr>
         <tr>
-            <td> Liminous </td>
+            <td> Luminous </td>
             <td> No </td>
         </tr>
         <tr>
