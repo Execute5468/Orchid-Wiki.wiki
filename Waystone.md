@@ -79,7 +79,8 @@ Waystone compasses point towards their respective waystones, and show the coordi
 `Using` a [recovery compass](https://minecraft.wiki/w/Recovery_Compass) on a fully charged waystone will teleport the player's totem of holding to the waystone, consuming all 4 charges. If the player does not have an active totem, the waystone is not fully charged, or the 2 blocks directly above the waystone are obstructed, the recovery will fail, playing an audible fail sound. Upon successful recovery, a 10 second cooldown will be applied to all waystone compasses held by the player, temporarily disabling its use for totem recovery.
 
 ### Redstone
+#### Comparator Interactivity
 A waystone with 1 charge provides a [comparator](https://minecraft.wiki/w/Comparator) output of 3. Each charge increases the signal strength by 4 for a maximum of 15.
 
-### Piston interactivity
+#### Piston interactivity
 Waystones cannot be pushed by pistons.
