@@ -57,8 +57,12 @@ Orchid adds several a **Chest** variant for every wood type, including oak. Thes
     </tbody>
 </table>
 
+## Obtaining
+### Crafting
+These chests can be crafted using 8 of their respective stripped logs. Doing so yields 2 chests.
+
 ## Trivia<br>
-+ Orchid's chests are rendered as block models, in constrast to vanilla chests which are rendered as block entities.
++ These chests are rendered as block models, in constrast to vanilla chests which are rendered as block entities.
   + When the chest is opened, it is temporarily rendered as a block entity in order to display the lid animation.
   + When the lid of the chest is closed, it reverts to rendering as a block model.
   + This has significant visual impact, such as allowing them to be seen from far away (beyond the 64-block limit of vanilla chests) as well as significantly improving performance when there are many chests on-screen.
