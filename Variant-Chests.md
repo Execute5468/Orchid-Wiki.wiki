@@ -2,7 +2,7 @@
 Orchid adds several a **Chest** variant for every wood type, including oak. These chests function nearly identically to their vanilla counterpart.
 
 <table>
-    <th width="308px" colspan="2">Bookshelves</th>
+    <th width="308px" colspan="2">Chests</th>
     <tbody>
         <tr>
             <td colspan="2"> 
