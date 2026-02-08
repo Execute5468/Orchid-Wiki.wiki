@@ -7,7 +7,7 @@
 - [Variant Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Bookshelves)
 - [Variant Chiseled Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chiseled-Bookshelves)
 - [Variant Campfires](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Campfires)
-- Variant Chests
+- [Variant Chests](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chests)
 - Vertical Slabs
 - Wrought Iron
 ## Client
