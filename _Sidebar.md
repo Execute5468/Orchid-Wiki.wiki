@@ -23,7 +23,7 @@
 - Wrought Iron Bulb
 ## Tools
 - [Tool & Combat Tweaks](https://github.com/Execute5468/Orchid-Wiki/wiki/Tool-Tweaks)
-- Padded Elytra
+- [Padded Elytra](https://github.com/Execute5468/Orchid-Wiki/wiki/Padded-Elytra)
 - [Trowel](https://github.com/Execute5468/Orchid-Wiki/wiki/Trowel)
 ## Data values
 - [Item Tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags)
