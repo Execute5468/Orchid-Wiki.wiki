@@ -72,7 +72,7 @@ Padded Elytra cannot be enchanted on the enchanting table, but on an anvil it ca
         <td> Weight </td>
     </tr>
     <tr>
-        <td> Protection <sup><a href="#note1">[note 1]</a></sup> </td>
+        <td width="200"> Protection <sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases overall damage reduction. </td>
         <td> IV </td>
         <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
