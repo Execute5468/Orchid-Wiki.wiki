@@ -18,10 +18,7 @@
 - [Variant Campfires](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Campfires)
 - [Variant Chests](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chests)
 - Vine snipping
-- Wrought Iron Block
-- Wrought Iron Grate
-- Wrought Iron Door
-- Wrought Iron Trapdoor
+- Wrought Iron
 ## Client
 - [Saturation Bar](https://github.com/Execute5468/Orchid-Wiki/wiki/Saturation-Bar)
 - Spyglass Zoom
