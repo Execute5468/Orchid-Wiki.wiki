@@ -1,14 +1,15 @@
 # [Wiki](https://github.com/Execute5468/Orchid-Wiki/wiki)
 ## Building
 - Bell Stands
-- Dyed Terracotta Pots
 - More Bells
+- [Dyed Flower Pot](https://github.com/Execute5468/Orchid-Wiki/wiki/Dyed-Flower-Pot)
+- Dyed Terracotta Pots
+- Vertical Slabs
 - Step Blocks
 - [Variant Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Bookshelves)
 - [Variant Chiseled Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chiseled-Bookshelves)
 - [Variant Campfires](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Campfires)
 - [Variant Chests](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chests)
-- Vertical Slabs
 - Wrought Iron
 ## Client
 - [Saturation Bar](https://github.com/Execute5468/Orchid-Wiki/wiki/Saturation-Bar)
