@@ -1,4 +1,10 @@
 # [Wiki](https://github.com/Execute5468/Orchid-Wiki/wiki)
+## Automation
+- Better Powered Rail
+- [Copper Hopper](https://github.com/Execute5468/Orchid-Wiki/wiki/Copper-Hopper)
+- Copper Rail
+- Wrought Iron Bulb
+- [Waystone](https://github.com/Execute5468/Orchid-Wiki/wiki/Waystone)
 ## Building
 - Bell Stands
 - More Bells
@@ -17,23 +23,17 @@
 - Model Changes
 ## Crafting
 - Crafting Tweaks
-## Redstone
-- Better Powered Rail
-- [Copper Hopper](https://github.com/Execute5468/Orchid-Wiki/wiki/Copper-Hopper)
-- Copper Rail
-- Wrought Iron Bulb
 ## Tools
 - [Tool & Combat Tweaks](https://github.com/Execute5468/Orchid-Wiki/wiki/Tool-Tweaks)
 - [Padded Elytra](https://github.com/Execute5468/Orchid-Wiki/wiki/Padded-Elytra)
 - [Trowel](https://github.com/Execute5468/Orchid-Wiki/wiki/Trowel)
-## Data values
-- [Item Tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags)
-- Block Tags
-## Miscellaneous
-- [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor)
-- GameRules
 - Preservation
+## Mechanics
+- [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor)
 - [Stackabundles](https://github.com/Execute5468/Orchid-Wiki/wiki/Stackabundles)
 - Totem of Holding
 - Vine snipping
-- [Waystone](https://github.com/Execute5468/Orchid-Wiki/wiki/Waystone)
+## Technical
+- GameRules
+- Block Tags
+- [Item Tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags)
