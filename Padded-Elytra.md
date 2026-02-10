@@ -57,7 +57,7 @@ Like regular armor, they do not take durability damage from damage sources that 
 Dyed padded elytra can have their dye remove by `using` them on a cauldron containing ordinary water.
 
 ### Repairing
-**Combining:** Padded Elytra can be repaired by combining two in a crafting grid or a grind stone. The durability of the two padded elytra are added together, plus an extra 5% durability. Do note that this requires both padded elytra to be of the exact same color. Regular elytra cannot be used to repair padded elytra. <br><br>
+**Combining:** Padded Elytra can be repaired by combining two in a crafting grid or a grindstone. The durability of the two padded elytra are added together, plus an extra 5% durability. Do note that this requires both padded elytra to be of the exact same color. Regular elytra cannot be used to repair padded elytra. <br><br>
 **Unit Repair:** Padded Elytra can be repaired by combining two, or by adding phantom membrane in an anvil. Repairing padded elytra with the anvil preserves its enchantments.
 
 ### Enchantments
