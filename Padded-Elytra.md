@@ -143,4 +143,4 @@ Padded Elytra cannot be enchanted on the enchanting table, but on an anvil it ca
     </tr>
 </table>
 
-<sup> <a name="note1"> Protection, Projectile Protection, Blast Protection, and Fire Protection are mutually exclusive. <a> </sup>
+<sup> 1. <a name="note1"> Protection, Projectile Protection, Blast Protection, and Fire Protection are mutually exclusive. <a> </sup>
