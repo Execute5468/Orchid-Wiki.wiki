@@ -23,8 +23,6 @@
 - [Saturation Bar](https://github.com/Execute5468/Orchid-Wiki/wiki/Saturation-Bar)
 - Spyglass Zoom
 - Model Changes
-## Crafting
-- Crafting Tweaks
 ## Tools
 - [Tool & Combat Tweaks](https://github.com/Execute5468/Orchid-Wiki/wiki/Tool-Tweaks)
 - [Padded Elytra](https://github.com/Execute5468/Orchid-Wiki/wiki/Padded-Elytra)
@@ -34,6 +32,7 @@
 - Wrought Iron Ingot
 ## Mechanics
 - [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor)
+- Crafting Tweaks
 - [Stackabundles](https://github.com/Execute5468/Orchid-Wiki/wiki/Stackabundles)
 - Totem of Holding
 ## Technical
