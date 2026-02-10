@@ -1,3 +1,6 @@
+&nbsp;&nbsp;&nbsp;&nbsp;<sup><i>Main article: [Flower Pot](https://minecraft.wiki/w/Flower_Pot)</i></sup> <br>
+A **dyed flower pot** is a decorative block that can contain flowers, bamboo, saplings, cacti, mushrooms, fungi, and other small plants. They function identically to their undyed variant.
+
 <table>
     <th width="308px" colspan="2">Dyed Flower Pot</th>
     <tbody>
@@ -51,3 +54,7 @@
         </tr>
     </tbody>
 </table>
+
+## Obtaining
+### Crafting
+Dyed flower pots can be crafted by combining a flower pot with a dye item inside a crafting grid.
