@@ -72,28 +72,28 @@ Padded Elytra cannot be enchanted on the enchanting table, but on an anvil it ca
         <td> Weight </td>
     </tr>
     <tr>
-        <td> Protection </td>
+        <td> Protection<sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases overall damage reduction. </td>
         <td> IV </td>
         <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
         <td> 10 </td>
     </tr>
     <tr>
-        <td> Projectile Protection </td>
+        <td> Projectile Protection<sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases damage reduction against projectiles. </td>
         <td> IV </td>
         <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
         <td> 5 </td>
     </tr>
     <tr>
-        <td> Blast Protection </td>
+        <td> Blast Protection<sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases damage reduction against explosions. </td>
         <td> IV </td>
         <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
         <td> 2 </td>
     </tr>
     <tr>
-        <td> Fire Protection </td>
+        <td> Fire Protection<sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases damage reduction against fire. </td>
         <td> IV </td>
         <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
@@ -142,3 +142,5 @@ Padded Elytra cannot be enchanted on the enchanting table, but on an anvil it ca
         <td> 1 </td>
     </tr>
 </table>
+
+<sup> <a name="note1"> Protection, Projectile Protection, Blast Protection, and Fire Protection are mutually exclusive. <a> </sup>
