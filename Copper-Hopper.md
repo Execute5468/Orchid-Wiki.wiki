@@ -55,7 +55,7 @@ A ****copper hopper**** is a low-capacity storage block that can be used to filt
 A copper hopper can be crafted from a wooden chest, a copper grate, and 5 copper ingots.
 
 ## Usage
-&nbsp;&nbsp;&nbsp;&nbsp;<sup>*See also: [Hopper](https://minecraft.wiki/w/Hopper)* </sup> <br>
+&nbsp;&nbsp;&nbsp;&nbsp;<sup>*See also: [Hopper](https://minecraft.wiki/w/Hopper) on Minecraft Wiki* </sup> <br>
 Copper Hoppers have very similar functionality to regular hoppers with the exception of its filtering capability and its usage as a crafting ingredient. <br><br>
 Unlike most blocks made of copper, copper hoppers cannot be waxed and do not oxidize.
 ### Crafting Ingredient
