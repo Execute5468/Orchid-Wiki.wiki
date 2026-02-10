@@ -36,4 +36,4 @@
 ## Technical
 - GameRules
 - Block Tags
-- [Item Tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags)
+- [Item Tags](https://github.com/Execute5468/Orchid-Wiki/wiki/Item-tags)<br><br>
