@@ -61,4 +61,5 @@ Wrought iron bulbs can be powered to emit light. The wrought iron bulb requires 
 ### Redstone Component
 When powered, a wrought iron bulb enters both a `lit` state and a `powered` state. The `lit` state persists for as long as it is receiving redstone power. The `powered` state persists for a fixed 2-tick duration, regardless of whether or not the power source was removed in the process. <br> <br>
 While `powered`, the wrought iron bulb softpowers every block around it. <br>
-The fact that this `powered` state only lasts for 2 ticks means that the wrought iron bulb emits a 2-tick pulse, effectively making it a single-block monostable circuit.
+The fact that this `powered` state only lasts for 2 ticks means that the wrought iron bulb emits a 2-tick pulse, effectively making it a single-block monostable circuit. <br> <br>
+In addition, wrought iron bulbs can also redirect redstone dust towards them, but only while `lit`.
