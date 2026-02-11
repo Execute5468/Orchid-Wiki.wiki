@@ -1,4 +1,4 @@
-A **wrought iron bulb** is a light-emitting block. It produces light when it receives redstone power. In addition, it also emits a short redstone pulse upon lighting up.
+A **wrought iron bulb** is a light-emitting and power source block. It produces light when it receives redstone power. In addition, it also emits a short redstone pulse upon lighting up.
 
 <table>
     <th width="308px" colspan="2">Wrought Iron Bulb</th>
