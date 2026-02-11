@@ -1,3 +1,5 @@
+A **wrought iron bulb** is a light-emitting block. It produces light when it receives redstone power. In addition, it also emits a short redstone pulse upon lighting up.
+
 <table>
     <th width="308px" colspan="2">Wrought Iron Bulb</th>
     <tbody>
@@ -49,3 +51,14 @@
         </tr>
     </tbody>
 </table>
+
+## Obtaining
+### Crafting
+Wrought iron bulbs can be crafted from 3 wrought iron blocks, 1 blaze rod, and 1 redstone dust. Doing so yields 4 wrought iron bulbs.
+
+## Usage
+Wrought iron bulbs can be powered to emit light. The wrought iron bulb requires constant a redstone power to be lit.
+### Redstone Component
+When powered, a wrought iron bulb enters both a `lit` state and a `powered` state. The `lit` state persists for as long as it is receiving redstone power. The `powered` state persists for a fixed 2-tick duration, regardless of whether or not the power source was removed in the process. <br> <br>
+While `powered`, the wrought iron bulb softpowers every block around it. <br>
+The fact that this `powered` state only lasts for 2 ticks means that the wrought iron bulb emits a 2-tick pulse, effectively making it a single-block monostable circuit.
