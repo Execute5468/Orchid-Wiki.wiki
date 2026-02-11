@@ -7,7 +7,7 @@ The ****waystone**** is a block that allows for the player to instantly teleport
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/6b670daf-1f0d-4fcf-bbed-cdc26f921fd9" /> <br>
+                    <img width="150" height="150" alt="waystone" src="https://github.com/user-attachments/assets/6b670daf-1f0d-4fcf-bbed-cdc26f921fd9" /> <br>
                 </div> 
             </td>
         </tr>
@@ -21,7 +21,7 @@ The ****waystone**** is a block that allows for the player to instantly teleport
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/Diamond_Pickaxe_JE3_BE3.png?7409d" /> </td>
+            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/Wooden_Pickaxe_JE3_BE3.png?fa797" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>
