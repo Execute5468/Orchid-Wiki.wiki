@@ -11,7 +11,7 @@
 - More Bells
 - [Dyed Flower Pot](https://github.com/Execute5468/Orchid-Wiki/wiki/Dyed-Flower-Pot)
 - [Terracotta Pot](https://github.com/Execute5468/Orchid-Wiki/wiki/Terracotta-Pot)
-- Glazed Terracotta Pot
+- [Glazed Terracotta Pot](https://github.com/Execute5468/Orchid-Wiki/wiki/Glazed-Terracotta-Pot)
 - Vertical Slabs
 - Step Blocks
 - [Variant Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Bookshelves)
