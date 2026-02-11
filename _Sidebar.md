@@ -3,7 +3,7 @@
 - Powered Rail
 - Copper Rail
 - [Copper Hopper](https://github.com/Execute5468/Orchid-Wiki/wiki/Copper-Hopper)
-- Wrought Iron Bulb
+- [Wrought Iron Bulb](https://github.com/Execute5468/Orchid-Wiki/wiki/Wrought-Iron-Bulb)
 - Wrought Iron Pressure Plate
 - [Waystone](https://github.com/Execute5468/Orchid-Wiki/wiki/Waystone)
 ## Building
