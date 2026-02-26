@@ -7,7 +7,7 @@ A ****copper hopper**** is a low-capacity storage block that can be used to filt
             <td colspan="2"> 
                 <div align="center"> 
                     <img width="150" height="150" alt="copper-hopper-block" src="assets/blocks/copper_hopper.png" /> <br>
-                    <img width="36" height="36" alt="copper-hopper-item" src="assets/blocks/copper_hopper.png" />
+                    <img width="36" height="36" alt="copper-hopper-item" src="assets/items/copper_hopper.png" />
                 </div> 
             </td>
         </tr>
