@@ -6,7 +6,7 @@ A **terracotta pot** is a storage block, crafted by dyeing a decorated pot.
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="155" alt="terracotta-pot" src="https://github.com/user-attachments/assets/628514ec-adea-4cc3-9e58-bc11a345be48" /> <br>
+                    <img width="150" height="155" alt="terracotta-pot" src="assets/blocks/terracotta_pots.gif" /> <br>
                 </div> 
             </td>
         </tr>
@@ -70,45 +70,45 @@ Both decorated pots and terracotta pots can have trims applied to them by combin
     <tbody align="center">
         <tr>
             <td>
-                <img width="150" height="155" alt="amethyst" src="https://github.com/user-attachments/assets/4e070e77-a29c-46f9-bb41-92fcc0b84b37" /> <br>
+                <img width="150" height="155" alt="amethyst" src="assets/blocks/pot_amethyst_trim.png" /> <br>
                 Amethyst Shard
             </td>
             <td>
-                <img width="150" height="155" alt="copper" src="https://github.com/user-attachments/assets/cbee77e8-f13b-49e4-9b07-25a06f308519" /> <br>
+                <img width="150" height="155" alt="copper" src="assets/blocks/pot_copper_trim.png" /> <br>
                 Copper Ingot
             </td>
             <td>
-                <img width="150" height="155" alt="diamond" src="https://github.com/user-attachments/assets/a4644f8e-7391-4e95-a5cb-a9b6a182525a" /> <br>
+                <img width="150" height="155" alt="diamond" src="assets/blocks/pot_diamond_trim.png" /> <br>
                 Diamond
             </td>
             <td>
-                <img width="150" height="155" alt="emerald" src="https://github.com/user-attachments/assets/8a3d5ed0-9567-4401-b064-545e3e10515a" /> <br>
+                <img width="150" height="155" alt="emerald" src="assets/blocks/pot_emerald_trim.png" /> <br>
                 Emerald
             </td>
             <td>
-                <img width="150" height="155" alt="gold" src="https://github.com/user-attachments/assets/c3d6ef24-c664-4e49-9a55-dc29a3a9df2e" /> <br>
+                <img width="150" height="155" alt="gold" src="assets/blocks/pot_gold_trim.png" /> <br>
                 Gold Ingot
             </td>
         </tr>
         <tr>
             <td>
-                <img width="150" height="155" alt="iron" src="https://github.com/user-attachments/assets/de18a2aa-30f3-482e-ba4d-48d3a4d61efa" /> <br>
+                <img width="150" height="155" alt="iron" src="assets/blocks/pot_iron_trim.png" /> <br>
                 Iron Ingot
             </td>
             <td>
-                <img width="150" height="155" alt="lapis" src="https://github.com/user-attachments/assets/a9d917f3-92ba-4996-81df-8389db8f9d0f" /> <br>
+                <img width="150" height="155" alt="lapis" src="assets/blocks/pot_lapis_trim.png" /> <br>
                 Lapis Lazuli
             </td>
             <td>
-                <img width="150" height="155" alt="quartz" src="https://github.com/user-attachments/assets/78fe84ee-39a2-438a-99fe-c503b22bb135" /> <br>
+                <img width="150" height="155" alt="quartz" src="assets/blocks/pot_quartz_trim.png" /> <br>
                 Nether Quartz
             </td>
             <td>
-                <img width="150" height="155" alt="netherite" src="https://github.com/user-attachments/assets/1b99b3e6-560f-4a32-b26f-b6e21ebee92e" /> <br>
+                <img width="150" height="155" alt="netherite" src="assets/blocks/pot_netherite_trim.png" /> <br>
                 Netherite Ingot
             </td>
             <td>
-                <img width="150" height="155" alt="redstone" src="https://github.com/user-attachments/assets/35155581-a5a2-47cc-ad69-2be3602b9613" /> <br>
+                <img width="150" height="155" alt="redstone" src="assets/blocks/pot_redstone_trim.png" /> <br>
                 Redstone Dust
             </td>
         </tr>

@@ -8,7 +8,7 @@ In addition, the standard "Bookshelf" has been renamed to "Oak Bookshelf"
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/a4089f17-6612-469d-9a69-e1af1337d661" />
+                    <img width="150" height="150" alt="bookshelves" src="assets/blocks/bookshelves.gif" />
                 </div> 
             </td>
         </tr>
@@ -22,7 +22,7 @@ In addition, the standard "Bookshelf" has been renamed to "Oak Bookshelf"
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff" /> </td>
+            <td> <img width="32" height = "32" alt="pickaxe" src="assets/tools/axe_any.png" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>

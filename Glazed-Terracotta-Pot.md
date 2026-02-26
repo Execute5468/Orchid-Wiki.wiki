@@ -6,7 +6,7 @@ A **glazed terracotta pot** is a storage block, obtained from smeling [terracott
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="155" alt="terracotta-pot" src="https://github.com/user-attachments/assets/8e6a3ff5-35de-4924-9ace-441765fb5cd9" /> <br>
+                    <img width="150" height="155" alt="terracotta-pot" src="assets/blocks/glazed_pots.gif" /> <br>
                 </div> 
             </td>
         </tr>

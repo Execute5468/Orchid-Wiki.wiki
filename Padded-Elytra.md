@@ -7,8 +7,8 @@
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="213" height="271" alt="padded-elytra-model" src="https://github.com/user-attachments/assets/01b6c666-9670-467a-8f47-50a768bfa572" /> <br>
-                    <img width="72" height="36" alt="copper-hopper-item" src="https://github.com/user-attachments/assets/ac853d1f-9606-473a-bfa2-bf7e63641d39" />
+                    <img width="213" height="271" alt="padded-elytra-model" src="assets/armor/padded_elytra.gif" /> <br>
+                    <img width="72" height="36" alt="padded-elytra-item" src="assets/items/padded_elytra.gif" />
                 </div> 
             </td>
         </tr>
@@ -18,11 +18,11 @@
         </tr>
         <tr>
             <td> Armor </td>
-            <td> 3 (<img src="https://minecraft.wiki/images/Armor_%28icon%29.png?63725"><img src="https://minecraft.wiki/images/Half_Armor_%28icon%29.png?94b74">)</td>
+            <td> 3 (<img src="assets/stats/armor_full.png"><img src="assets/stats/armor_half.png">)</td>
         </tr>
         <tr>
             <td> Armor toughness </td>
-            <td> 3 (<img src="https://minecraft.wiki/images/Armor_%28icon%29.png?63725"><img src="https://minecraft.wiki/images/Half_Armor_%28icon%29.png?94b74">)</td>
+            <td> 3 (<img src="assets/stats/armor_full.png"><img src="assets/stats/armor_half.png">)</td>
         </tr>
         <tr>
             <td> Durability </td>
@@ -49,7 +49,7 @@ Padded Elytra can be crafted with 2 shulker shells and one elytra. In addition, 
 
 ## Usage
 &nbsp;&nbsp;&nbsp;&nbsp;<sup><i>Main article: [Elytra](https://minecraft.wiki/w/Elytra) on Minecraft Wiki</i></sup> <br>
-When worn, padded elytra provide 3 (<img src="https://minecraft.wiki/images/Armor_%28icon%29.png?63725"><img src="https://minecraft.wiki/images/Half_Armor_%28icon%29.png?94b74">) armor points, 3 (<img src="https://minecraft.wiki/images/Armor_%28icon%29.png?63725"><img src="https://minecraft.wiki/images/Half_Armor_%28icon%29.png?94b74">) armor toughness, and 1 (10%) knockback resistance. <br> <br>
+When worn, padded elytra provide 3 (<img src="assets/stats/armor_full.png"><img src="assets/stats/armor_half.png">) armor points, 3 (<img src="assets/stats/armor_full.png"><img src="assets/stats/armor_half.png">) armor toughness, and 1 (10%) knockback resistance. <br> <br>
 In contrast to standard armor, which takes durability damage relative to the amount of damage received, padded elytra take a flat 1 point of durability damage for every hit that they absorb. This chance is affected by the unbreaking enchantment. <br>
 Like regular armor, they do not take durability damage from damage sources that bypass armor.
 
@@ -75,70 +75,70 @@ Padded Elytra cannot be enchanted on the enchanting table, but on an anvil it ca
         <td width="200"> Protection <sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases overall damage reduction. </td>
         <td> IV </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 10 </td>
     </tr>
     <tr>
         <td> Projectile Protection <sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases damage reduction against projectiles. </td>
         <td> IV </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 5 </td>
     </tr>
     <tr>
         <td> Blast Protection <sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases damage reduction against explosions. </td>
         <td> IV </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 2 </td>
     </tr>
     <tr>
         <td> Fire Protection <sup><a href="#note1">[note 1]</a></sup> </td>
         <td> Increases damage reduction against fire. </td>
         <td> IV </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 5 </td>
     </tr>
     <tr>
         <td> Thorns </td>
         <td> Deals returning damage to attackers </td>
         <td> III </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 1 </td>
     </tr>
     <tr>
         <td> Unbreaking </td>
         <td> Grants a chance to negate durability consumption </td>
         <td> III </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 5 </td>
     </tr>
     <tr>
         <td> Mending </td>
         <td> Repairs the chestplate when obtaining experience </td>
         <td> I </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 2 </td>
     </tr>
     <tr>
         <td> Preservation </td>
         <td> Preserves the item in the player's inventory upon death. </td>
         <td> I </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 2 </td>
     </tr>
     <tr>
         <td> Curse of Vanishing </td>
         <td> The padded elytra vanishes on death, not droping as an item. </td>
         <td> I </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 1 </td>
     </tr>
     <tr>
         <td> Curse of Binding </td>
         <td> Removes the ability to de-equip the padded elytra </td>
         <td> I </td>
-        <td> <img src="https://minecraft.wiki/images/BlockSprite_anvil.png?a26c9"> Anvil </td>
+        <td> <img src="assets/icons/anvil.png"> Anvil </td>
         <td> 1 </td>
     </tr>
 </table>

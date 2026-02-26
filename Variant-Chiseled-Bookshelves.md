@@ -8,9 +8,9 @@ In addition, the standard "Chiseled Bookshelf" has been renamed to "Chiseled Oak
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/da14991f-6092-46f0-b3a8-04689b89ce2c" /> <br>
+                    <img width="150" height="150" alt="trowel" src="assets/blocks/chiseled_bookshelves_empty.gif" /> <br>
                     <sup> Empty </sup> <br>
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/1a3e796a-12e1-4cbb-8705-a5d1e243cba1" /> <br>
+                    <img width="150" height="150" alt="trowel" src="assets/blocks/chiseled_bookshelves_full.gif" /> <br>
                     <sup> Full </sup>
                 </div> 
             </td>
@@ -25,7 +25,7 @@ In addition, the standard "Chiseled Bookshelf" has been renamed to "Chiseled Oak
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff" /> </td>
+            <td> <img width="32" height = "32" alt="pickaxe" src="assets/tools/axe_any.png" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>

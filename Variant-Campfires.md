@@ -10,30 +10,30 @@ Orchid introduces a new type of campfire that comes in all burnable wood types. 
         </tr>
         <tr>
             <td align="center"> 
-                <img width="150" height="150" alt="regular-ashless" src="https://github.com/user-attachments/assets/7dd44596-99b4-4594-8b10-3bbb86e81676" /> <br>
+                <img width="150" height="150" alt="regular-ashless" src="assets/blocks/campfire_ashless.gif" /> <br>
                 <sup> Ashless </sup> <br>
-                <img width="150" height="150" alt="regular-coal-ash" src="https://github.com/user-attachments/assets/ff76a42c-8f69-419c-a9b8-41f4888a158b" /> <br>
+                <img width="150" height="150" alt="regular-coal-ash" src="assets/blocks/campfire_coal.gif" /> <br>
                 <sup> Coal/Charcoal Ash </sup> <br>
-                <img width="150" height="150" alt="regular-soul-ash" src="https://github.com/user-attachments/assets/a094cb4b-5e53-4b54-b746-2f398c305370" /> <br>
+                <img width="150" height="150" alt="regular-soul-ash" src="assets/blocks/campfire_soul.gif" /> <br>
                 <sup> Soul Soil Ash </sup> <br>
-                <img width="150" height="150" alt="lit-regular-coal-ash" src="https://github.com/user-attachments/assets/09948649-f317-4217-b94a-04a3ecb9eb91" /> <br>
+                <img width="150" height="150" alt="lit-regular-coal-ash" src="assets/blocks/campfire_coal_lit.gif" /> <br>
                 <sup> Lit Coal/Charcoal Ash</sup> <br>
-                <img width="150" height="150" alt="lit-regular-soul-ash" src="https://github.com/user-attachments/assets/24647ecb-2ce9-4f2a-95d1-cc84022bbe66" /> <br>
+                <img width="150" height="150" alt="lit-regular-soul-ash" src="assets/blocks/campfire_soul_lit.gif" /> <br>
                 <sup> Lit Soul Soil Ash </sup> <br>
-                    <img width="36" height="36" alt="regular-item" src="https://github.com/user-attachments/assets/a52792ac-b289-4e49-a364-cfeae96a4bdd" />
+                    <img width="36" height="36" alt="regular-item" src="assets/items/campfire.gif" />
             </td>
             <td align="center"> 
-                <img width="150" height="150" alt="stripped-ashless" src="https://github.com/user-attachments/assets/ad1cf010-373f-49a6-bd54-0bedabc68479" /> <br>
+                <img width="150" height="150" alt="stripped-ashless" src="assets/blocks/stripped_campfire_ashless.gif" /> <br>
                 <sup> Ashless </sup> <br>
-                <img width="150" height="150" alt="stripped-coal-ash" src="https://github.com/user-attachments/assets/a68d2389-4ea0-4964-9739-66bb27a4afc1" /> <br>
+                <img width="150" height="150" alt="stripped-coal-ash" src="assets/blocks/stripped_campfire_coal.gif" /> <br>
                 <sup> Coal/Charcoal Ash </sup> <br>
-                <img width="150" height="150" alt="stripped-soul-ash" src="https://github.com/user-attachments/assets/4d6d189f-44f3-4b76-ac77-dbfa06919fda" /> <br>
+                <img width="150" height="150" alt="stripped-soul-ash" src="assets/blocks/stripped_campfire_soul.gif" /> <br>
                 <sup> Soul Soil Ash </sup> <br>
-                <img width="150" height="150" alt="lit-stripped-coal-ash" src="https://github.com/user-attachments/assets/262c02cb-fc5f-4c51-80e0-5711d3579035" /> <br>
+                <img width="150" height="150" alt="lit-stripped-coal-ash" src="assets/blocks/stripped_campfire_coal_lit.gif" /> <br>
                 <sup> Lit Coal/Charcoal Ash</sup> <br>
-                <img width="150" height="150" alt="lit-stripped-soul-ash" src="https://github.com/user-attachments/assets/80b86a39-b8c6-400d-9cfd-4d84cc8a5ffc" /> <br>
+                <img width="150" height="150" alt="lit-stripped-soul-ash" src="assets/blocks/stripped_campfire_soul_lit.gif" /> <br>
                 <sup> Lit Soul Soil Ash </sup> <br>
-                    <img width="36" height="36" alt="stripped-item" src="https://github.com/user-attachments/assets/41868a6c-edcb-442e-bb9b-73d83edf1a52" />
+                    <img width="36" height="36" alt="stripped-item" src="assets/items/stripped_campfire.gif" />
             </td>
         </tr>
         <tr>
@@ -46,7 +46,7 @@ Orchid introduces a new type of campfire that comes in all burnable wood types. 
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff" /> </td>
+            <td> <img width="32" height = "32" alt="pickaxe" src="assets/tools/axe_any.png" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>

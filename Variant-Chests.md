@@ -7,9 +7,9 @@ Orchid adds several a **Chest** variant for every wood type, including oak. Thes
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/b077399b-4d6c-446a-b54c-16fd8e334900" /> <br>
+                    <img width="150" height="150" alt="chests" src="assets/blocks/chests.gif" /> <br>
                     <sup>Single</sup> <br>
-                    <img width="150" height="150" alt="trowel" src="https://github.com/user-attachments/assets/a2ca6e7a-8030-4c0d-868c-ae9e6da8274d" /> <br>
+                    <img width="150" height="150" alt="double-chests" src="assets/blocks/double_chests.gif" /> <br>
                     <sup>Double</sup> <br>
                 </div> 
             </td>
@@ -24,7 +24,7 @@ Orchid adds several a **Chest** variant for every wood type, including oak. Thes
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="32" height = "32" alt="pickaxe" src="https://minecraft.wiki/images/SlotSprite_Axe_Required.png?051ff" /> </td>
+            <td> <img width="32" height = "32" alt="pickaxe" src="assets/tools/axe_any.png" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>

@@ -7,8 +7,8 @@ A **dyed flower pot** is a decorative block that can contain flowers, bamboo, sa
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="flower-pots" src="https://github.com/user-attachments/assets/9b56e3be-0adf-4bb4-9db1-17c01461e09c" /> <br>
-                    <img alt="flower-pot-items" src="https://github.com/user-attachments/assets/26318aaf-c969-4225-a299-003a5c0f22cf" /> <br>
+                    <img width="150" height="150" alt="flower-pots" src="assets/flower_pots_block.gif" /> <br>
+                    <img alt="flower-pot-items" src="assets/flower_pots_items.gif" /> <br>
                 </div> 
             </td>
         </tr>

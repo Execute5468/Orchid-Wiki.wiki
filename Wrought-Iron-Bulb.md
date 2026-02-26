@@ -6,9 +6,9 @@ A **wrought iron bulb** is a light-emitting and power source block. It produces 
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="terracotta-pot" src="https://github.com/user-attachments/assets/2576f94e-6e85-4539-aed7-054692cac1fe" /> <br>
+                    <img width="150" height="150" alt="terracotta-pot" src="assets/blocks/wrought_iron_bulb_unpowered.gif" /> <br>
                     <sup> Unpowered </sup> <br>
-                    <img width="150" height="150" alt="terracotta-pot" src="https://github.com/user-attachments/assets/27e6af0c-2763-44a7-b45f-26d415affe21" /> <br>
+                    <img width="150" height="150" alt="terracotta-pot" src="assets/blocks/wrought_iron_bulb_powered.gif" /> <br>
                     <sup> Powered </sup>
                 </div> 
             </td>
@@ -23,7 +23,7 @@ A **wrought iron bulb** is a light-emitting and power source block. It produces 
         </tr>
         <tr>
             <td> Tool </td>
-            <td> <img width="32" height="32" src="https://minecraft.wiki/images/Stone_Pickaxe_JE2_BE2.png?650b0" /> </td>
+            <td> <img width="32" height="32" src="assets/tools/pickaxe_any.png" /> </td>
         </tr>
         <tr>
             <td> Blast resistance </td>

@@ -4,7 +4,7 @@
     <th width="308px" colspan="2">Trowel</th>
     <tbody>
         <tr>
-            <td colspan="2"> <div align="center"> <img width="160" height="160" alt="trowel" src="https://github.com/user-attachments/assets/f846833a-0d1f-417c-bed4-6d2efa8c991e" /> </div> </td>
+            <td colspan="2"> <div align="center"> <img width="160" height="160" alt="trowel" src="assets/items/trowel.png" /> </div> </td>
         </tr>
         <tr>
             <td>Rarity tier</td>
