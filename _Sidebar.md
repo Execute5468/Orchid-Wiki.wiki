@@ -13,7 +13,7 @@
 - [Terracotta Pot](https://github.com/Execute5468/Orchid-Wiki/wiki/Terracotta-Pot)
 - [Glazed Terracotta Pot](https://github.com/Execute5468/Orchid-Wiki/wiki/Glazed-Terracotta-Pot)
 - [Vertical Slabs](https://github.com/Execute5468/Orchid-Wiki/wiki/Vertical-Slabs)
-- [Steps](httpsL//github.com/Execute5468/Orchid-Wiki/wiki/Steps)
+- [Steps](https://github.com/Execute5468/Orchid-Wiki/wiki/Steps)
 - [Variant Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Bookshelves) x
 - [Variant Chiseled Bookshelves](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chiseled-Bookshelves)
 - [Variant Campfires](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Campfires)
