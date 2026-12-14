@@ -3,9 +3,13 @@
 - [Powered Rail](https://github.com/Execute5468/Orchid-Wiki/wiki/Powered-Rail)
 - [Copper Rail](https://github.com/Execute5468/Orchid-Wiki/wiki/Copper-Rail)
 - [Copper Hopper](https://github.com/Execute5468/Orchid-Wiki/wiki/Copper-Hopper)
+- Copper Pipe
 - [Wrought Iron Bulb](https://github.com/Execute5468/Orchid-Wiki/wiki/Wrought-Iron-Bulb)
 - [Wrought Iron Pressure Plate](https://github.com/Execute5468/Orchid-Wiki/wiki/Wrought-Iron-Pressure-Plate)
 - [Waystone](https://github.com/Execute5468/Orchid-Wiki/wiki/Waystone)
+- Half Slime Block
+- Half Honey Block
+- Half Redstone Block
 ## Building
 - [Bell Stand](https://github.com/Execute5468/Orchid-Wiki/wiki/Bell-Stand)
 - [Variant Bells](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Bells)
@@ -20,6 +24,12 @@
 - [Variant Chests](https://github.com/Execute5468/Orchid-Wiki/wiki/Variant-Chests)
 - [Vine snipping](https://github.com/Execute5468/Orchid-Wiki/wiki/Vine-Snipping)
 - Wrought Iron
+- Coarse Dirt Slab
+- Copper Blockset
+- Terracotta Blockset
+- Concrete Blockset
+- Coppper Fire
+- Warped Warts
 ## Client
 - [Saturation Bar](https://github.com/Execute5468/Orchid-Wiki/wiki/Saturation-Bar)
 - Adjustable Spyglass
@@ -31,11 +41,14 @@
 - Preservation
 - Salt
 - Wrought Iron Ingot
+- Warped Warts
+- Basalt Sponge
 ## Mechanics
 - [Alt Cursor](https://github.com/Execute5468/Orchid-Wiki/wiki/Alt-Cursor)
 - Crafting Tweaks
 - [Stackabundles](https://github.com/Execute5468/Orchid-Wiki/wiki/Stackabundles)
 - Totem of Holding
+- More Dispenser Behaviors
 ## Technical
 - GameRules
 - Block Tags
