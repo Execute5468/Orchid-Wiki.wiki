@@ -50,7 +50,7 @@ Padded Elytra can be crafted with 2 shulker shells and one elytra. In addition, 
 ## Usage
 &nbsp;&nbsp;&nbsp;&nbsp;<sup><i>Main article: [Elytra](https://minecraft.wiki/w/Elytra) on Minecraft Wiki</i></sup> <br>
 When worn, padded elytra provide 3 (<img src="assets/stats/armor_full.png"><img src="assets/stats/armor_half.png">) armor points, 3 (<img src="assets/stats/armor_full.png"><img src="assets/stats/armor_half.png">) armor toughness, and 1 (10%) knockback resistance. <br> <br>
-In contrast to standard armor, which takes durability damage relative to the amount of damage received, padded elytra take a flat 1 point of durability damage for every hit that they absorb. This chance is affected by the unbreaking enchantment. <br>
+In contrast to standard armor, which takes durability damage relative to the amount of damage received, padded elytra take up to a maximum of 4 points of durability damage for every hit that they absorb. This chance is affected by the unbreaking enchantment. <br>
 Like regular armor, they do not take durability damage from damage sources that bypass armor.
 
 ### Undyeing
