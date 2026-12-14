@@ -6,9 +6,7 @@ A **Copper rail** is a type of rail that either increases or halts the velocity 
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="copper-rail-unpowered" src="assets/blocks/copper_rail_unpowered.gif" /> <br>
-                    <img width="150" height="150" alt="copper-rail" src="assets/blocks/copper_rail.gif" /> <br>
-                    <img width="36" height="36" alt="copper-rail-item" src="assets/items/copper_rails.gif" />
+                    <img width="150" height="352" alt="copper-rails" src="assets/blocks/copper_rails.gif" />
                 </div> 
             </td>
         </tr>
