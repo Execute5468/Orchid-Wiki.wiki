@@ -8,9 +8,7 @@ There exists a lot of redstone contraptions that rely on the peak 8 block/s spee
         <tr>
             <td colspan="2"> 
                 <div align="center"> 
-                    <img width="150" height="150" alt="powered-rail-unpowered" src="assets/blocks/powered_rail_unpowered.png" /> <br>
-                    <img width="150" height="150" alt="powered-rail" src="assets/blocks/powered_rail.png" /> <br>
-                    <img width="36" height="36" alt="powered-rail-item" src="assets/items/powered_rail.png" />
+                    <img width="150" height="352" alt="powered-rail" src="../raws/main/assets/blocks/powered_rail.png" />
                 </div> 
             </td>
         </tr>
