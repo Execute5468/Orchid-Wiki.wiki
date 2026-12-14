@@ -39,6 +39,7 @@
 - [Padded Elytra](https://github.com/Execute5468/Orchid-Wiki/wiki/Padded-Elytra)
 - [Trowel](https://github.com/Execute5468/Orchid-Wiki/wiki/Trowel)
 - Preservation
+- Seeking
 - Salt
 - Wrought Iron Ingot
 - Warped Warts
